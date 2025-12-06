@@ -42,6 +42,7 @@ class IssueDetailPage extends ConsumerWidget {
             Text(issue.title, style: textTheme.titleMedium),
             const Divider(),
             Flexible(
+
               fit: FlexFit.tight,
               child: SingleChildScrollView(
                 child: MarkdownBody(
